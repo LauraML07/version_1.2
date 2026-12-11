@@ -46,7 +46,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="10dp"
-        android:hint="Ciudad (Jaén, Granada...)"
+        android:hint="Ciudad"
         android:inputType="textCapWords"
         android:minHeight="48dp" />
 
@@ -55,7 +55,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:layout_marginBottom="10dp"
-        android:hint="Categoría (Especialidad, Brunch, Pastelería, Terraza)"
+        android:hint="Categoría"
         android:inputType="textCapWords"
         android:minHeight="48dp" />
 
